@@ -90,6 +90,8 @@ That one decision explains most of the design, and most of the limits.
 - [[Editing a prototype]]: change a prototype from its preview with
   Figma-style tools, a Design panel and keyboard shortcuts, written straight
   into its file.
+- [[Building a slide deck for Edit mode]]: the optional attributes that
+  make Insert group, label and preview a deck's layouts and components.
 
 **Driving it**
 

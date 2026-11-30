@@ -489,5 +489,6 @@ On Windows and Linux, read **Ctrl** for ⌘, **Alt** for ⌥ and **Shift** for �
 ## Related
 
 - [[Publishing a built app]]: publishing HTML as-is, which Edit mode needs.
+- [[Building a slide deck for Edit mode]]: the optional attributes that make Insert better on a deck.
 - [[Reviewing a built site]]: the comment layer that shares the notch.
 - [[About the prototype demo]]: a prototype to try it on.
