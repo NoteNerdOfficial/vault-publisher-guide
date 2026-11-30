@@ -141,7 +141,7 @@ folded.
 
 | Section | What is in it |
 | --- | --- |
-| **Position** | Alignment in its parent, rotation, and **Detach from auto layout** to place a layer freely. A detached layer has **Put back** to return it. |
+| **Position** | A switch for where the layer sits, **Auto layout** (or **In flow**) or **Absolute** to place it freely, then alignment in its parent and rotation. |
 | **Auto layout** | Direction (down, across, wrap or grid), alignment, gap, padding on each side, columns and rows for a grid, and **Clip content**. **Add auto layout** on a layer without it. |
 | **Sizing** | Width and height, each **Fixed**, **Hug contents** or **Fill container**, with **Min and max**. |
 | **Appearance** | Opacity, corner radius (one for all corners or each separately) and blend mode. |
@@ -446,7 +446,7 @@ On Windows and Linux, read **Ctrl** for ⌘, **Alt** for ⌥ and **Shift** for �
 | ⌥⌘G (or ⌘G) / ⇧⌘G | Frame the selection / ungroup. |
 | Arrow keys | Reorder it in its row, column or grid. |
 | ⌘] / ⌘[ | Bring forward / send backward. |
-| Arrow keys, on a detached layer | Nudge 1 px; with ⇧, 10 px. |
+| Arrow keys, on an absolute layer | Nudge 1 px; with ⇧, 10 px. |
 | I | Eyedropper. |
 | ⌘Z / ⇧⌘Z | Undo / redo. |
 
@@ -474,7 +474,7 @@ On Windows and Linux, read **Ctrl** for ⌘, **Alt** for ⌥ and **Shift** for �
 - Width and height have no **◇** for variables.
 - A text style from Insert can be added, but not applied to a layer already
   on the page, since that can mean changing its tag.
-- **Put back** on a detached layer keeps the fixed width it was given.
+- Switching an absolute layer back to **Auto layout** keeps the fixed width it was given.
 - The panel floats over the page rather than pushing it aside.
 - The eyedropper needs a Chromium-based browser.
 - A layer the page's script made, rather than the file, can be styled but
