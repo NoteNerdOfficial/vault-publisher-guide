@@ -17,10 +17,6 @@ Through GitHub's **Git Data API** (blobs, a tree, a commit, a ref) and then
 GitHub Pages is pointed at the branch. There is no git binary involved, no
 workflow file, and no `workflow` token scope needed.
 
-Each commit names the account's login at its GitHub noreply address as
-author and committer, so publishing to a public repository does not publish
-the account's email.
-
 The *built* site is committed, not your Markdown. See
 [[Rendering inside Obsidian]] for why nothing could rebuild it on a server
 anyway.

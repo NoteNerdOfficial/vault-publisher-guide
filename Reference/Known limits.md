@@ -52,20 +52,6 @@ goes for a file an as-is HTML page references.
 > [!warning] For anything that must not go out, use the frontmatter flag
 > → [[Choosing what gets published]]
 
-## A self-hosted GitHub's noreply address is a guess
-
-Publish commits name the account's noreply address rather than its email.
-On github.com that is `<id>+<login>@users.noreply.github.com`. On GitHub
-Enterprise Server the host is taken from the API address, which has not been
-tried against a real server. A wrong guess only leaves the commits unlinked
-from the account; the publish still works.
-
-## A folder too big for GitHub to list stops a publish
-
-A large branch is listed folder by folder, but a single folder holding more
-than about 100,000 entries cannot be listed at all. A publish then cannot
-tell what it may delete, so it commits nothing.
-
 ## A locked site cannot publish incrementally
 
 Every build mints a fresh salt and a fresh IV per file, so every encrypted file
