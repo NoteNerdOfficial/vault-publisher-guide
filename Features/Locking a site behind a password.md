@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-06
 tags:
   - feature
   - encryption
@@ -71,6 +71,11 @@ locked replaces the worker with one that removes itself.
 > workers. There the page falls back to blob URLs, and a code-split
 > application or a runtime `fetch()` fails as it used to. Tested in Chromium
 > on GitHub Pages; not yet in Safari.
+
+> [!warning] Extra publishes are not locked
+> A password locks the main site. A folder sent as an extra publish goes out
+> in the clear, and a locked root still serves it normally.
+> See [[Publishing more than one thing to one site]].
 
 ## What it is not
 

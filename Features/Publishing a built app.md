@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-23
+updated: 2026-12-06
 tags:
   - feature
   - html
@@ -107,6 +107,11 @@ that does this.
 anything. A page with a framework root element and no `<script>` at all is
 reported as such.
 
+> [!tip] Published with the vault, or on its own
+> Everything above goes out with the vault, in the same publish. To update a
+> prototype without rebuilding the vault, make it an **extra publish**
+> instead. See [[Publishing more than one thing to one site]].
+
 ## The vault as the project
 
 This works: the app at the root with its `src`, its `node_modules` and a
@@ -117,6 +122,8 @@ application publishes wherever you point it: at `/dist/` by default, at
 
 ## Related
 
+- [[Publishing more than one thing to one site]]: a prototype published on
+  its own, so updating it does not rebuild the vault.
 - [[About the as-is demo]]: the example in this vault.
 - [[Known limits]]: a runtime-computed path, a Vite source page, and a locked
   site in a browser without service workers.

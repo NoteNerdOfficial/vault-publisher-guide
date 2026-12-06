@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-06
 tags:
   - reference
   - settings
@@ -68,10 +68,12 @@ Not settings, but they sit at the top because they are what you came for.
 | **Connection** | — | Checks the token and reports what it found. |
 | **Repository** | empty | `owner/repo`. |
 | **Branch** | `gh-pages` | |
-| **Custom domain** | empty | Written to `CNAME` on every publish. |
+| **Site folder** | empty | Blank is the root. A folder publishes the vault there instead; the address is shown beneath. |
+| **Custom domain** | empty | Written to `CNAME` on every publish at the root. |
 | **GitHub Enterprise** | off | A different API base. |
+| **Extra publishes** | none | Vault folders sent as they are to their own folders of the site, each with a name, a vault folder, a site folder, its own command and an upload button. |
 
-→ [[Publishing to GitHub Pages]]
+→ [[Publishing to GitHub Pages]], and [[Publishing more than one thing to one site]] for the last.
 
 ## Password
 

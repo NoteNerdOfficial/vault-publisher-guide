@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-06
+updated: 2026-12-06
 pinned: 5
 tags:
   - feature
@@ -16,6 +16,10 @@ The build makes a site. This is the part that puts it on the internet.
 Through GitHub's **Git Data API** (blobs, a tree, a commit, a ref) and then
 GitHub Pages is pointed at the branch. There is no git binary involved, no
 workflow file, and no `workflow` token scope needed.
+
+Each commit names the account's login at its GitHub noreply address as
+author and committer, so publishing to a public repository does not publish
+the account's email.
 
 The *built* site is committed, not your Markdown. See
 [[Rendering inside Obsidian]] for why nothing could rebuild it on a server
@@ -43,14 +47,16 @@ publish.
 | --- | --- |
 | **Repository** | `owner/repo`. In this vault it is the placeholder `your-username/your-site-repo`; replace it with yours. |
 | **Branch** | `gh-pages` by default. |
-| **Custom domain** | Written to a `CNAME` file in the branch on **every** publish. |
+| **Site folder** | Blank for the root. A folder puts the vault there instead. See [[Publishing more than one thing to one site]]. |
+| **Custom domain** | Written to a `CNAME` file at the root of the branch on **every** publish at the root. |
 | **GitHub Enterprise** | A different API base, for a GitHub that is not github.com. |
 
 > [!note] Why the domain is rewritten every time
 > GitHub Pages reads the domain from a file in the branch, not from the
 > repository settings alone. A publish that sent a complete tree without it
 > would silently un-set a domain you had configured in the web UI. So once it
-> is set here, it is written every time.
+> is set here, it is written every time. Only a publish at the root writes
+> it, because GitHub reads it from the root alone.
 
 > [!warning] Private repositories
 > GitHub Pages cannot serve a private repository on a free plan. There is a
@@ -68,7 +74,9 @@ make every page look changed on every build, and the manifest would match
 nothing.
 
 Files the build no longer produces are **pruned**: a note you deleted or
-un-published does not linger as a page on the live site.
+un-published does not linger as a page on the live site. A folder another
+publish owns is left alone; see
+[[Publishing more than one thing to one site]].
 
 > [!warning] A password costs you this
 > Every encrypted build mints a fresh salt and a fresh IV per file, so every
@@ -98,4 +106,6 @@ site lives in. See [[Linking back to the source]].
 
 - [[Install and first build]]: do this locally first.
 - [[Locking a site behind a password]]: if public is not what you want.
+- [[Publishing more than one thing to one site]]: the vault in a folder, and
+  prototypes published on their own beside it.
 - [[Commands and automation]]: publishing without clicking.

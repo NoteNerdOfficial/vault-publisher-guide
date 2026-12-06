@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-05
+updated: 2026-12-06
 tags:
   - feature
   - commands
@@ -23,6 +23,11 @@ All seven are in the palette under **Vault Publisher**:
 | **Sync review comments with the tracker now** | Pulls and pushes state immediately, ignoring the quiet interval. |
 
 The first three also have buttons in the settings panel.
+
+Each extra publish adds one more, **Publish <name> (extra publish)**, which
+publishes that folder alone. It is named after the row, so a hotkey bound to
+it survives the list being reordered; renaming the row makes a new command.
+See [[Publishing more than one thing to one site]].
 
 ## Running something on load
 
