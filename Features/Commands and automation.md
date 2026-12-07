@@ -24,10 +24,9 @@ All seven are in the palette under **Vault Publisher**:
 
 The first three also have buttons in the settings panel.
 
-Each extra publish adds one more, **Publish <name> (extra publish)**, which
-publishes that folder alone. It is named after the row, so a hotkey bound to
-it survives the list being reordered; renaming the row makes a new command.
-See [[Publishing more than one thing to one site]].
+**Publish site to GitHub** sends every site, the main one and each added
+folder. To send one added folder alone, use the upload button on its row in
+settings. See [[Publishing more than one thing to one site]].
 
 ## Running something on load
 

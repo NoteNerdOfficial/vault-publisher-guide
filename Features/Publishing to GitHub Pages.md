@@ -103,5 +103,5 @@ site lives in. See [[Linking back to the source]].
 - [[Install and first build]]: do this locally first.
 - [[Locking a site behind a password]]: if public is not what you want.
 - [[Publishing more than one thing to one site]]: the vault in a folder, and
-  prototypes published on their own beside it.
+  more folders as sites of their own beside it.
 - [[Commands and automation]]: publishing without clicking.

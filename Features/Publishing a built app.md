@@ -107,10 +107,10 @@ that does this.
 anything. A page with a framework root element and no `<script>` at all is
 reported as such.
 
-> [!tip] Published with the vault, or on its own
-> Everything above goes out with the vault, in the same publish. To update a
-> prototype without rebuilding the vault, make it an **extra publish**
-> instead. See [[Publishing more than one thing to one site]].
+> [!tip] A prototype at its own address
+> Everything above goes out with the site it is in. To give a folder of
+> prototypes and notes its own address, with its own search and tree, add it
+> under **More folders**. See [[Publishing more than one thing to one site]].
 
 ## The vault as the project
 

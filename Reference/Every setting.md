@@ -28,6 +28,7 @@ Not settings, but they sit at the top because they are what you came for.
 | **Site name** | **unset** | No default on purpose. |
 | **Scope** | **unchosen** | Whole vault or one folder. No default on purpose. |
 | **Folder** | — | Shown when the scope is a folder. |
+| **More folders** | none | Shown when the scope is a folder. More vault folders, each published as a site of its own at its own site path, with an upload button to publish it alone. → [[Publishing more than one thing to one site]] |
 | **Require a frontmatter flag** | off | The whitelist. Fails safe. |
 | **Publish HTML files as-is** | off | → [[Publishing a built app]] |
 | **Homepage** | empty | Falls back to `README.md`, `index.md`, `Home.md`, then a generated overview. |
@@ -71,9 +72,8 @@ Not settings, but they sit at the top because they are what you came for.
 | **Site folder** | empty | Blank is the root. A folder publishes the vault there instead; the address is shown beneath. |
 | **Custom domain** | empty | Written to `CNAME` on every publish at the root. |
 | **GitHub Enterprise** | off | A different API base. |
-| **Extra publishes** | none | Vault folders sent as they are to their own folders of the site, each with a name, a vault folder, a site folder, its own command and an upload button. |
 
-→ [[Publishing to GitHub Pages]], and [[Publishing more than one thing to one site]] for the last.
+→ [[Publishing to GitHub Pages]], and [[Publishing more than one thing to one site]] for the site folder.
 
 ## Password
 

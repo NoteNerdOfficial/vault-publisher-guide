@@ -72,9 +72,9 @@ locked replaces the worker with one that removes itself.
 > application or a runtime `fetch()` fails as it used to. Tested in Chromium
 > on GitHub Pages; not yet in Safari.
 
-> [!warning] Extra publishes are not locked
-> A password locks the main site. A folder sent as an extra publish goes out
-> in the clear, and a locked root still serves it normally.
+> [!note] Added folders are locked too
+> The password locks every site of a publish: the main one and each added
+> folder, each with its own lock.
 > See [[Publishing more than one thing to one site]].
 
 ## What it is not

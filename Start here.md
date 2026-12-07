@@ -76,8 +76,8 @@ That one decision explains most of the design, and most of the limits.
   and what it costs you.
 - [[Publishing a built app]]: HTML published as-is, folders published whole,
   and sending a prototype to the front page of the site.
-- [[Publishing more than one thing to one site]]: the vault in a folder of
-  its site, and prototypes beside it that publish on their own.
+- [[Publishing more than one thing to one site]]: more folders of the
+  vault, each a site of its own at its own path.
 
 **Reviewing it**
 
